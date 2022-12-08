@@ -61,8 +61,8 @@
 1. Micro USB slot for charging the accumulator. 
 2. Touchscreen for displaying information and menu navigation. 
 3. **OK** button for switching the device on/off, confirmation button. 
-4. **LEFT** button for menu navigation, return to previous menu when pressing for 2 seconds. 
+4. **LEFT** button for menu navigation, return to previous menu when you press it for 2 seconds. 
 5. **RIGHT** button — menu navigation. 
-6. Measuring probe — it is inserted in the product to measure nitrate content level. Protective cap protects the probe. 
+6. Measuring probe — you insert it in the product to measure nitrate content level. Protective cap protects the probe. 
 
 ![](https://github.com/tbioniq/elemi/blob/main/soeks_2.jpg)
