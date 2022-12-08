@@ -8,12 +8,23 @@
 
 **SOEKS Ecovisor F4 is designed to:**
 
-- express analysis of nitrate content in fresh fruit and vegetables. Nitrate content analysis is based on conductivity of alternating high-frequency current in the measured product (ionometry) 
+- Perform express analysis of nitrate content in fresh fruit and vegetables. Nitrate content analysis is based on conductivity of alternating high-frequency current in the measured product (ionometry) 
 
-- define radiation background level and identifying radioactive contaminated foods and construction supplies. Ecotester can easily assess the level of radioactivity according to the power level of ion radiation (gamma radiation and beta particles flux)
+- Define radiation background levels and identify radioactive contaminated foods and construction supplies. Ecotester can easily assess the levels of radioactivity according to the power level of ion radiation (gamma radiation and beta particles flux)
 
-- recording of electromagnetic field in facilities, living areas and from domestic appliances. When electromagnetic fields are detected, electric and magnetic field intensities are evaluated
+- Record the electromagnetic field in facilities, living areas and from domestic appliances. When detecting electric and magnetic fields, it evaluates their intensities
 
-- water quality evaluation. The analysis is based on measurement of high-frequency alternating current conductivity
+- Evaluate water quality. The analysis is based on measurement of high-frequency alternating current conductivity
 
 
+| Name of Specification | Indication |
+| --- | --- |
+| Nitrate Tester     |           
+|Scale range of possible nitrate content, mg/kg| From 20 to 5 000 |
+|Temperature compensating, °C| From 0 to 30|
+|Measurement uncertainty|±12%|
+|Water quality measurement Scale range, ppm, (mg/I)|Up to 5 000 Resolution|
+|||
+|||
+|||
+|||
