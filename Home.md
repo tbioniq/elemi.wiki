@@ -28,8 +28,8 @@
 |Resolution ppm, (mg/I)| 10|
 |Temperature compensating, °C|From 0 to 30|
 |Measurement uncertainty|±12%|
-|Dosimeter|
-|||
-|||
+|**Dosimeter**|
+|Measurement units|Sievert, Roentgen|
+|Scale range of possible radiation background, mSv/h|Up to 1 000|
 |||
 |||
