@@ -44,7 +44,12 @@
 |Max. permissible relative measurement uncertainty for electric field, %|± 18%|
 |**General specifications**|
 |Operating time including hibernation, hours|Up to 24|
-|||
-|||
-|||
-|||
+|Power supply|AAA accumulator|
+|Power supply range, V|2.2 - 3.5|
+|Overall dimensions, height x width x thickness, max, mm|147x54x21|
+|Device mass (with power supply), max, grs|95|
+|Battery charging current, max, mA|300|
+|Current from power supply or USB, max, mA|500|
+|Charger output voltage, V|From 4.5 to 5.5|
+|Display TFT|320x240|
+|Operating temperatures range, °C|From -20 to +40|
