@@ -19,11 +19,16 @@
 
 | Name of Specification | Indication |
 | --- | --- |
-| Nitrate Tester     |           
+| **Nitrate Tester**     |           
 |Scale range of possible nitrate content, mg/kg| From 20 to 5 000 |
 |Temperature compensating, °C| From 0 to 30|
 |Measurement uncertainty|±12%|
-|Water quality measurement Scale range, ppm, (mg/I)|Up to 5 000 Resolution|
+|**Water quality measurement**|
+|Scale range, ppm, (mg/I)|Up to 5 000|
+|Resolution ppm, (mg/I)| 10|
+|Temperature compensating, °C|From 0 to 30|
+|Measurement uncertainty|±12%|
+|Dosimeter|
 |||
 |||
 |||
