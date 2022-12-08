@@ -39,6 +39,11 @@
 |**Electromagnetic field**|
 |Scale range of electric field frequency, Hz|From 20 to 2 000|
 |Scale range of magnetic field (magnetic induction) intensity crest value, Alm, (meTI)|From 0,08 to 20 (from 0,10 to 25)|
+|Max. permissible relative measurement uncertainty of magnetic field intensity, %|± 18%|
+|Scale range of magnetic field intensity crest value, V/m|From 10 to 5 000|
+|Max. permissible relative measurement uncertainty for electric field, %|± 18%|
+|**General specifications**|
+|Operating time including hibernation, hours|Up to 24|
 |||
 |||
 |||
