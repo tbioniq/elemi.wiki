@@ -31,5 +31,10 @@
 |**Dosimeter**|
 |Measurement units|Sievert, Roentgen|
 |Scale range of possible radiation background, mSv/h|Up to 1 000|
+|Registered gamma ray energy, MeV|From 0,1|
+|Warning thresholds, mSv/h|From 0,1 to 100|
+|||
+|||
+|||
 |||
 |||
