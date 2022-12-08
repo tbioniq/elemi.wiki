@@ -16,6 +16,7 @@
 
 - Evaluate water quality. The analysis is based on measurement of high-frequency alternating current conductivity
 
+## Specifications
 
 | Name of Specification | Indication |
 | --- | --- |
@@ -33,7 +34,11 @@
 |Scale range of possible radiation background, mSv/h|Up to 1 000|
 |Registered gamma ray energy, MeV|From 0,1|
 |Warning thresholds, mSv/h|From 0,1 to 100|
-|||
+|Warning threshold of accumulated dose, Sv|From 0,1x10* to 1|
+|Time of accumulated dose, days|Up to 1 000|
+|**Electromagnetic field**|
+|Scale range of electric field frequency, Hz|From 20 to 2 000|
+|Scale range of magnetic field (magnetic induction) intensity crest value, Alm, (meTI)|From 0,08 to 20 (from 0,10 to 25)|
 |||
 |||
 |||
