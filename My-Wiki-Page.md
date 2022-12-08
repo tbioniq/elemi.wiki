@@ -53,3 +53,14 @@
 |Charger output voltage, V|From 4.5 to 5.5|
 |Display TFT|320x240|
 |Operating temperatures range, °C|From -20 to +40|
+
+## The Device
+
+### The main parts of the device consist of: 
+
+1. Micro USB slot for charging the accumulator. 
+2. Touchscreen for displaying information and menu navigation. 
+3. **OK** button for switching the device on/off, confirmation button. 
+4. **LEFT** button for menu navigation, return to previous menu when pressing for 2 seconds. 
+5. **RIGHT** button — menu navigation. 
+6. Measuring probe is inserted in the product to measure nitrate content level. Protective cap protects the probe. 
