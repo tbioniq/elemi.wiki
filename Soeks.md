@@ -28,6 +28,8 @@
 
 - Evaluate water quality. The analysis is based on measurement of high-frequency alternating current conductivity
 
+##
+
 ## Specifications
 
 | Name of Specification | Indication |
@@ -65,6 +67,8 @@
 |Charger output voltage, V|From 4.5 to 5.5|
 |Display TFT|320x240|
 |Operating temperatures range, °C|From -20 to +40|
+
+##
 
 ## The Device
 
