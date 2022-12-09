@@ -2,6 +2,18 @@
 
 ## This is a test page with some Markdown examples
 
+##
+
+## Table of Contents
+
+1. [Purpose](#Purpose)
+
+2. [Specifications](#Specifications)
+
+3. [The Device](#TheDevice)
+
+##
+
 ![](https://github.com/tbioniq/elemi/blob/main/soeks_1.jpg)
 
 ## Purpose
