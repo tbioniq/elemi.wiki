@@ -10,7 +10,7 @@
 
 2. [Specifications](#Specifications)
 
-3. [The Device](#The Device)
+3. [The Device](#The-Device)
 
 ##
 
